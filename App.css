@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* Main Container */
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+  background: #e277ea;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #facc15;
+}
+
+/* Hero Section */
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: #dbeafe;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #172554;
+}
+
+.hero p {
+  margin: 10px;
+  font-size: 18px;
+}
+
+/* Course Section */
+
+.course-section {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.course-section h2 {
+  margin-bottom: 25px;
+}
+
+.course-section input {
+  width: 60%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 30px;
+}
+
+/* Course List */
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+/* Course Card */
+
+.course-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.course-card h3 {
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+.course-card p {
+  margin-bottom: 12px;
+}
+
+button {
+  background: #ee80cd;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #172554;
+}
+
+/* Registration Form */
+
+.form-section {
+  width: 450px;
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-section h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #172554;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section label {
+  margin-bottom: 7px;
+  font-weight: bold;
+}
+
+.form-section input {
+  padding: 11px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-section button {
+  margin-top: 10px;
+}
+
+.error {
+  color: rgb(232, 126, 223);
+  margin-top: 15px;
+  text-align: center;
+}
+
+/* Student Section */
+
+.student-section {
+  padding: 40px 8%;
+  text-align: center;
+}
+
+.student-section h2 {
+  margin-bottom: 25px;
+}
+
+.student-card {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 500px;
+  text-align: left;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.student-card p {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .course-section input {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+
+}
